@@ -49,6 +49,16 @@ The K-Means model identified three clusters representing different academic perf
 
 **Silhouette Score:** 0.4095
 
+## Visualizations
+
+### 1. Elbow Method
+
+![Elbow Method](visualizations/elbow_method.png)
+
+### 2. K-Means Clustering Results
+
+![K-Means Clustering](visualizations/K_Means.png)
+
 ## Repository Contents
 
 | File | Description |
