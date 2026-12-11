@@ -53,11 +53,11 @@ The K-Means model identified three clusters representing different academic perf
 
 ### 1. Elbow Method
 
-![Elbow Method](Visualisations/elbow_method.png)
+![Elbow Method](photos/elbow_method.png)
 
 ### 2. K-Means Clustering Results
 
-![K-Means Clustering](Visualisations/K_Means.png)
+![K-Means Clustering](photos/K_Means.png)
 
 ## Repository Contents
 
